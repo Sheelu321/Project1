@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopEase
 
 Scripts and configuration for the **ShopEase** Linux web server, built in Module 1 of the
@@ -110,3 +111,7 @@ git push                       # send it to GitHub
   owned by devops1 with permissions `600`.
 - If a secret is ever pushed by mistake, deleting the file is not enough: it stays in the
   Git history. Revoke it (BotFather `/revoke`) and create a new one.
+=======
+# Project1
+My first project repository
+>>>>>>> 5c1f8bc0101d4032300d9b1cdd317213e38a3a08
